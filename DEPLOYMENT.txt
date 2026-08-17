@@ -1,0 +1,16 @@
+FAR FROM MATRIX - READY PACKAGE
+
+Railway:
+1. Upload this project/ZIP.
+2. Set BOT_TOKEN in Railway Variables.
+3. Set ADMIN_IDS to your Telegram admin IDs.
+4. Keep one replica.
+
+Features fixed:
+- Work request Reply / Accept / Decline
+- Requester notifications
+- Services: Add / Edit / Delete / Enable / Disable
+- Public users see active services
+- SQLite database created automatically
+
+Important: a requester must have started the bot before the bot can DM them.
